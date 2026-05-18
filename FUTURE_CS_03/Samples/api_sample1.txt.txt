@@ -1,0 +1,4 @@
+GET /users
+
+Risk:
+Public API exposes user information without authentication.

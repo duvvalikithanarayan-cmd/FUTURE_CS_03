@@ -1,0 +1,4 @@
+GET /posts
+
+Risk:
+No rate limiting may allow API abuse and spam requests.
